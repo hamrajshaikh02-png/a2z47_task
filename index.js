@@ -6,10 +6,10 @@ var session = require("express-session");
 require("dotenv").config();
 
 var conn = mysql.createConnection({
-    host:"btpx4g4ghtlenyjc8yxr-mysql.services.clever-cloud.com",
-    user:"uqpqntukkfjjdarl",
-    password:"mMs8A8FkHrVJQvEFw7tT",
-    database:"btpx4g4ghtlenyjc8yxr"
+    host:"bhgtjmr8rusavapbqoqc-mysql.services.clever-cloud.com",
+    user:"upu7ygzi0qoumvop",
+    password:"JxUS6TvSQQqagBpNwbrJ",
+    database:"bhgtjmr8rusavapbqoqc"
 });
 
 var exe = util.promisify(conn.query).bind(conn);
